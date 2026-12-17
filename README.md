@@ -52,7 +52,7 @@ Beyond my core work, I contribute to open-source projects, mentor junior enginee
     </td>
      <td align="center" width="90">
         <a href="https://go.dev/solutions/use-cases" target="_blank"><img alt="TypeScript" width="45" height="45" style="padding:10px;" src="https://go.dev/blog/go-brand/Go-Logo/SVG/Go-Logo_Blue.svg" /></a>
-        <br><h4>TypeScript</h4>
+        <br><h4>GO</h4>
     </td>
     <td align="center" width="90">
         <a href="https://www.php.net/" target="_blank"><img alt="PHP" width="45" height="45" style="padding:10px;" src="https://raw.githubusercontent.com/HighAmbition211/HighAmbition211/auxiliary/languages/php.svg" /></a>
