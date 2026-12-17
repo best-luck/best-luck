@@ -50,6 +50,10 @@ Beyond my core work, I contribute to open-source projects, mentor junior enginee
         <a href="https://www.typescriptlang.org/" target="_blank"><img alt="TypeScript" width="45" height="45" style="padding:10px;" src="https://raw.githubusercontent.com/HighAmbition211/HighAmbition211/auxiliary/languages/typescript.svg" /></a>
         <br><h4>TypeScript</h4>
     </td>
+     <td align="center" width="90">
+        <a href="https://go.dev/solutions/use-cases" target="_blank"><img alt="TypeScript" width="45" height="45" style="padding:10px;" src="https://go.dev/blog/go-brand/Go-Logo/SVG/Go-Logo_Blue.svg" /></a>
+        <br><h4>TypeScript</h4>
+    </td>
     <td align="center" width="90">
         <a href="https://www.php.net/" target="_blank"><img alt="PHP" width="45" height="45" style="padding:10px;" src="https://raw.githubusercontent.com/HighAmbition211/HighAmbition211/auxiliary/languages/php.svg" /></a>
         <br><h4>PHP</h4>
@@ -109,6 +113,14 @@ Beyond my core work, I contribute to open-source projects, mentor junior enginee
         <br><h4>Angular</h4>
     </td>
     <td align="center" width="90">
+        <a href="https://gin-gonic.com/" target="_blank"><img alt="Gin" width="45" height="45" style="padding:10px;" src="https://gin-gonic.com/_astro/gin.D6H2T_2v.png" /></a>
+        <br><h4>Gin</h4>
+    </td>
+     <td align="center" width="90">
+        <a href="https://echo.labstack.com/" target="_blank"><img alt="Echo" width="45" height="45" style="padding:10px;" src="https://echo.labstack.com/_astro/logo-dark.DUmknlTT.svg" /></a>
+        <br><h4>Echo</h4>
+    </td>
+    <td align="center" width="90">
         <a href="https://angular.dev/" target="_blank"><img alt="Angular" width="45" height="45" style="padding:10px;" src="https://avatars.githubusercontent.com/u/14101776?s=200&v=4" /></a>
         <br><h4>Flutter</h4>
     </td>
@@ -120,6 +132,7 @@ Beyond my core work, I contribute to open-source projects, mentor junior enginee
         <a href="https://vuejs.org/" target="_blank"><img alt="Vue" width="45" height="45" style="padding:10px;" src="https://raw.githubusercontent.com/HighAmbition211/HighAmbition211/auxiliary/frameworks/vue.gif" /></a>
         <br><h4>Vue</h4>
     </td>
+ <tr>
     <td align="center" width="90">
         <a href="https://www.djangoproject.com/" target="_blank"><img alt="Django" width="45" height="45" style="padding:10px;" src="https://raw.githubusercontent.com/HighAmbition211/HighAmbition211/auxiliary/frameworks/django.svg" /></a>
         <br><h4>Django</h4>
@@ -136,6 +149,7 @@ Beyond my core work, I contribute to open-source projects, mentor junior enginee
         <a href="https://jestjs.io/" target="_blank"><img alt="Jest" width="45" height="45" style="padding:10px;" src="https://github.com/github/explore/blob/main/topics/swift/swift.png?raw=true" /></a>
         <br><h4>Swift</h4>
     </td>
+  </tr>
 </table>
 
 ### Database
